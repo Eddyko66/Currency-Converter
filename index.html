@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Währungsrechner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <h1>Währungsrechner</h1>
+        <p class="subtitle">Kleines Lernprojekt – Umrechnung zwischen EUR, USD, TRY und GBP.</p>
+
+        <div class="converter">
+            <div class="row">
+                <label for="amount">Betrag</label>
+                <input type="number" id="amount" placeholder="z.B. 100" value="100">
+            </div>
+
+            <div class="row">
+                <label for="from">Von</label>
+                <select id="from">
+                    <option value="EUR">EUR – Euro</option>
+                    <option value="USD">USD – US-Dollar</option>
+                    <option value="TRY">TRY – Türkische Lira</option>
+                    <option value="GBP">GBP – Britisches Pfund</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <label for="to">Nach</label>
+                <select id="to">
+                    <option value="USD">USD – US-Dollar</option>
+                    <option value="EUR">EUR – Euro</option>
+                    <option value="TRY">TRY – Türkische Lira</option>
+                    <option value="GBP">GBP – Britisches Pfund</option>
+                </select>
+            </div>
+
+            <button id="convertBtn">Umrechnen</button>
+
+            <div class="result" id="result">
+                Ergebnis wird hier angezeigt.
+            </div>
+        </div>
+
+        <p class="info">
+            Hinweis: Die Wechselkurse sind beispielhaft im Code hinterlegt und dienen nur zu Lernzwecken.
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
